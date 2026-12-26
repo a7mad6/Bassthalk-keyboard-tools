@@ -1,6 +1,7 @@
 # Bassthalk Keyboard Tools
 
 Answer Bassthalk exam/homework questions **from the keyboard** — no mouse, no scrolling up to التالي to move between questions.
+
 Main benefit is faster submission of homework and more time to focus in exams on answering rather than "Did I choose the right option?"
 and obviously a replacement if your mouse is broken. I use it while on 200% zoom to see the questions clearly.
 
