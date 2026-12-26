@@ -32,6 +32,7 @@ Or: open the script file → click **Raw** → Violentmonkey shows the install s
 | `Alt+L` | Cycle the key layout (A S D F / J K L ; / numbers only) |
 | `Alt+S` | Toggle auto-skip (advance after answering) |
 | `Alt+Q` or `Alt+F` | Flag / unflag the current question | (تعلم على السؤال عشان ترجعله)
+| `Alt+H` | Show/hide the built-in tutorial (also the `?` button in the panel) |
 | `Alt+A` | Show/hide the helper panel |
 
 ## What's in the panel
@@ -44,6 +45,7 @@ Or: open the script file → click **Raw** → Violentmonkey shows the install s
 - **Flag / note** — mark a question with an amber ⚑ badge on the grid and an optional note; flagged questions are skipped by "Compare all".
 - **Auto-skip switch** (next to STOP) — when on (default), picking an answer advances to the next question; when off, you stay on the question.
 - **STOP** — cancel any running fill/compare.
+- **`?` button** — opens the built-in tutorial listing every shortcut and every panel control.
 
 ## Notes
 
