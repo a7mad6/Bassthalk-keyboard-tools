@@ -47,6 +47,7 @@ Or: open the script file → click **Raw** → Violentmonkey shows the install s
 
 ## Notes
 
+- Made with AI
 - Keyboard mode is **off** by default. Turn it on with `Alt+K` or the panel button.
 - The script is scoped to `bassthalk.com` and works on both the homework question pages and the exam pages.
 - Wrong-answer popups are respected: on تدريب تفاعلي that show `صواب` / `خطأ`, a wrong answer cancels the auto-advance and leaves you on the question.
