@@ -1,5 +1,8 @@
 # Bassthalk Keyboard Tools
 
+<img width="301" height="351" alt="image" src="https://github.com/user-attachments/assets/7be323d3-4d58-498c-a347-c2a12d5178e7" />
+
+
 Answer Bassthalk exam/homework questions **from the keyboard** — no mouse, no scrolling up to التالي to move between questions.
 
 Main benefit is faster submission of homework and more time to focus in exams on answering rather than "Did I choose the right option?"
