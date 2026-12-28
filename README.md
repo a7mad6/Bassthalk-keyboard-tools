@@ -1,6 +1,6 @@
 # Bassthalk Keyboard Tools
 
-<img width="301" height="351" alt="image" src="https://github.com/user-attachments/assets/7be323d3-4d58-498c-a347-c2a12d5178e7" />
+<img width="383" height="481" alt="image" src="https://github.com/user-attachments/assets/e3d4d125-37bf-46a6-a2ca-b4fe8a49b42d" />
 
 
 Answer Bassthalk exam/homework questions **from the keyboard** — no mouse, no scrolling up to التالي to move between questions.
