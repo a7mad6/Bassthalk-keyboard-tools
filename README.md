@@ -16,7 +16,7 @@ Your hands stay on the keyboard.
 
 Requires script manager I suggest [Violentmonkey](https://violentmonkey.github.io/).
 
-**[Install Bassthalk Keyboard Helper](https://raw.githubusercontent.com/a7mad6/Bassthalk-keyboard-tools/main/bassthalk-keyboard-tools.user.js)**
+**[Install Bassthalk Keyboard Tools](https://raw.githubusercontent.com/a7mad6/Bassthalk-keyboard-tools/main/bassthalk-keyboard-tools.user.js)**
 
 Or: open the script file → click **Raw** → Violentmonkey shows the install screen.
 
