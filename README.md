@@ -37,10 +37,10 @@ Or: open the script file → click **Raw** → Violentmonkey shows the install s
 
 ## What's in the panel
 
-- **Keyboard: ON/OFF** — turns the answer keys on or off.
+- **Keyboard: ON/OFF** — turns answering by keyboard on/off
 - **Keys: <layout>** — cycles the key layout.
 - **Answers box + Fill sequence** — paste a string like `ABCD-AC` and the script fills the questions in order (`-` skips a question).
-مفيد في تسليم الواجب لو معاك ك string حروف او أرقام يسلم علطول
+مفيد في تسليم الواجب لو معاك ك string حروف او أرقام، يسلم علطول
 - **Compare all** — checks the answers on the page's question grid against your answer string.
 - **Flag / note** — mark a question with an amber ⚑ badge on the grid and an optional note; flagged questions are skipped by "Compare all".
 - **Auto-skip switch** (next to STOP) — when on (default), picking an answer advances to the next question; when off, you stay on the question.
