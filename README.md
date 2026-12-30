@@ -60,7 +60,7 @@ Or: open the script file → click **Raw** → Violentmonkey shows the install s
 - If a fill or compare is running, the letter keys are ignored until it finishes or you hit STOP.
 - The shortcut toggles use `Alt` because they don't collide with the browser or the site's own shortcuts.
 
-##contact
+## contact
 Discord: ahmaster1
 
 ## License
