@@ -60,6 +60,9 @@ Or: open the script file → click **Raw** → Violentmonkey shows the install s
 - If a fill or compare is running, the letter keys are ignored until it finishes or you hit STOP.
 - The shortcut toggles use `Alt` because they don't collide with the browser or the site's own shortcuts.
 
+##contact
+Discord: ahmaster1
+
 ## License
 
 [![License: MITNC-1.1](https://img.shields.io/badge/License-MITNC--1.1-red.svg)](https://github.com/the-shop/mitnc/blob/v1.1/LICENSE)
